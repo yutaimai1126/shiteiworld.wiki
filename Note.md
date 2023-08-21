@@ -1,1 +1,1 @@
-# Note
+A page where I write my thoughts about Aikido.
