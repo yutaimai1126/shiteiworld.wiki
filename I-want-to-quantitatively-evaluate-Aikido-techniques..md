@@ -62,14 +62,12 @@ Thus, by describing Aikido movements from a scientific perspective, we will be a
 
 4. My passion for Aikido
 
-I am currently studying physics at a university in Japan. At the same time, I practice Aikido daily at a dojo belonging to Aikikai.
-And when I look at Aikido from a natural scientific point of view, I feel that there is still a lot of room for research.
+I am currently studying physics at a university in Japan. At the same time, I practice Aikido daily at a dojo belonging to Aikikai.  
+And when I look at Aikido from a natural scientific point of view, I feel that there is still a lot of room for research.  
 Also, in my research life, I have a major theme to prove the rationality of Aikido techniques.
 
-As part of aikido training, it is often the case that the ukemi is taken by the uke without going against the tori’s movement.It may be that Aikido inexperienced people say that Aikido is a fake or something.You can find it by looking in the comments section of Aikido videos uploaded to YouTube.After experiencing firsthand the rationality of Aikido, I felt an indescribable sense of frustration at the sight of it. At the same time, I strongly felt that I had a mission to scientifically prove the rationality of Aikido techniques.
+As part of aikido training, it is often the case that the ukemi is taken by the uke without going against the tori’s movement. It may be that Aikido inexperienced people say that Aikido is a fake or something. You can find it by looking in the comments section of Aikido videos uploaded to YouTube. After experiencing firsthand the rationality of Aikido, I felt an indescribable sense of frustration at the sight of it. At the same time, I strongly felt that I had a mission to scientifically prove the rationality of Aikido techniques.
 
-From now on, I will continue to study physics and other studies related to physical exercise in order to become a professional in motion analysis.I would also like to describe Aikido techniques from a scientific perspective and introduce a quantitative evaluation method to Aikido.
-
-I currently operate a website called [Shiteiworld](https://shiteiworld.com/), where I document what I learn in my daily Aikido practice.In order to reach Aikido practitioners around the world, I write all of my articles in English. I also post on Instagram as [Shiteiworld](https://www.instagram.com/shiteiworld/).
+From now on, I will continue to study physics and other studies related to physical exercise in order to become a professional in motion analysis. I would also like to describe Aikido techniques from a scientific perspective and introduce a quantitative evaluation method to Aikido.
 
 Dear readers who have read this far, I will continue to study Aikido with passion, and I hope you will continue to support me!
