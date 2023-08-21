@@ -1,2 +1,4 @@
 - [[home]]
     - [[My daily practice]]
+        - [[Journey to 1st kyu]]
+            - [[2022 July]]
