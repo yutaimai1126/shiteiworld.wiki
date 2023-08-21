@@ -10,11 +10,13 @@ The Aikikai Foundation explains Aikido on its official website as follows.
 
 A video of the founder, Morihei Ueshiba, was uploaded to YouTube. Please watch the following video to get a rough understanding of what kind of martial art Aikido is.
 
+[植芝 盛平 1935 Original](https://youtu.be/d_edhmu-iFE)
+
 Aikido is now practiced all over the world by men, women, and children of all ages.
 
 > Aikido is expanding globally. The overseas spread of Aikido began in the 1950s, and currently (2018) there are organizations and associations in approximately 140 countries, about 70% of the world’s countries.
 
-[About Aikido｜Aikikai Foundation](http://www.aikikai.or.jp/aikido/about.html)]
+[About Aikido｜Aikikai Foundation](http://www.aikikai.or.jp/aikido/about.html)
 
 In addition, according to the official Aikikai website, “Aikido does not compete with others for superiority or inferiority, and therefore does not involve matches or competitions.” In other words, if we were to classify Aikido as a sport, it would be a lifelong sport, not a competitive sport.
 The difference between a lifelong sport and a competitive sport is explained in the following website.
