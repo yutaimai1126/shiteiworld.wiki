@@ -8,4 +8,7 @@
             - [[2022 September]]
             - [[2022 October]]
     - [[Note]]
+        - [[I wanna prove Aikido is rational]]
         - [[I want to quantitatively evaluate Aikido techniques.]]
+        - [[Tips for relaxing muscles in Aikido]]
+        
