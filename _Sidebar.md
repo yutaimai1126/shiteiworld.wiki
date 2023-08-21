@@ -2,3 +2,7 @@
     - [[My daily practice]]
         - [[Journey to 1st kyu]]
             - [[2022 July]]
+        - [[Journey to 1st dan]]
+            - [[2022 August]]
+            - [[2022 September]]
+            - [[2022 October]]
