@@ -3,6 +3,7 @@
         - [[Journey to 1st kyu]]
             - [2022 July](https://github.com/yutaimai1126/shiteiworld/wiki/2022-July-_Journey-to-1st-kyu)
         - [[Journey to 1st dan]]
+            - [2022 July](https://github.com/yutaimai1126/shiteiworld/wiki/2022-July-_Journey-to-1st-dan)
             - [[2022 August]]
             - [[2022 September]]
             - [[2022 October]]
