@@ -1,9 +1,15 @@
 # 2022/7/23
 1. Use the skeleton in such a way that relaxed muscles stretch like rubber and exert elasticity.
 
+![](https://github.com/yutaimai1126/shiteiworld/blob/main/docs/img/my_daily_practice/2022_7/2022_7_23/1.jpg)
+
 2. Be precise in “Han1mi”(your half-body posture).
 
+![](https://github.com/yutaimai1126/shiteiworld/blob/main/docs/img/my_daily_practice/2022_7/2022_7_23/2.jpg)
+
 3. When doing “Yokomenn Uchi(striking on the side of the head)”, open the rib cage and swing the arm up, and swing the arm down while closing the rib cage.
+
+![](https://github.com/yutaimai1126/shiteiworld/blob/main/docs/img/my_daily_practice/2022_7/2022_7_23/3.jpg)
 
 # 2022/7/26
 1. When taking the Hanmi posture, bring the front side of the pelvis closer to the direction of forward motion.
