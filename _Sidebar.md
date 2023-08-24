@@ -7,6 +7,7 @@
             - [[2022 August]]
             - [[2022 September]]
             - [[2022 October]]
+            - [[2023 August]]
     - [[Note]]
         - [[I want to quantitatively evaluate Aikido techniques.]]
         - [[I wanna prove Aikido is rational]]
